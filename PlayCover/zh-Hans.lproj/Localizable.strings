@@ -344,6 +344,8 @@
 "button.Unlock" = "解锁";
 "settings.toggle.rootWorkDir" = "在 root 目录启动应用程序";
 "settings.toggle.rootWorkDir.help" = "将应用程序的工作目录改为/，就像在iOS上一样。如果应用程序运行不正常，请关闭此功能";
+"settings.toggle.ignoreUnityKeyboardInitializationError" = "忽略 Unity 键盘初始化错误";
+"settings.toggle.ignoreUnityKeyboardInitializationError.help" = "如果 Unity 游戏因重复初始化已创建的键盘而闪退，请开启此选项。下次启动游戏时生效。";
 "keycover.confirmMasterPassword" = "确认主密码";
 "keycover.oldMasterPassword" = "当前主密码";
 "keycover.error.blankPassword" = "密码不能为空";

@@ -325,6 +325,8 @@
 "button.Reset" = "重設";
 "button.Unlock" = "解鎖";
 "settings.toggle.rootWorkDir.help" = "將應用程式的工作目錄改為/，就像在 iOS 上一樣。如果應用程式表現不正常，請將其關閉";
+"settings.toggle.ignoreUnityKeyboardInitializationError" = "忽略 Unity 鍵盤初始化錯誤";
+"settings.toggle.ignoreUnityKeyboardInitializationError.help" = "如果 Unity 遊戲因重複初始化已建立的鍵盤而閃退，請開啟此選項。下次啟動遊戲時生效。";
 "keycover.confirmMasterPassword" = "確認主密碼";
 "keycover.oldMasterPassword" = "目前主密碼";
 "keycover.error.blankPassword" = "密碼不能留空";
